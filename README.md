@@ -9,8 +9,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/SaivenkatGajabinkar/DSA/tree/master/0680-valid-palindrome-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SaivenkatGajabinkar/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Greedy
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/SaivenkatGajabinkar/DSA/tree/master/0680-valid-palindrome-ii) |
+## Array
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SaivenkatGajabinkar/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+## Hash Table
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SaivenkatGajabinkar/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SaivenkatGajabinkar/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
